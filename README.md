@@ -47,6 +47,29 @@ Because it embeds a full Plotly chart per item, the file itself is sizeable
 open in a browser. Re-generate it any time with the command in
 [`COMMANDS.md`](./COMMANDS.md) after new data comes in.
 
+**What one chart looks like** (real data, Samba 1 rice - actual price with
+its reported range shaded behind it, next to the 30-day Prophet forecast
+with its uncertainty range shaded behind it):
+
+![Single item chart](./docs/preview_chart.png)
+
+**What the full report page looks like** (a 6-item sample of the 65-item grid
+- each card in the real report is interactive and has its own "View large"
+button):
+
+![Grid of charts](./docs/preview_grid.png)
+
+**The suitability table behind the item selection** (`prophet_data_sufficiency.xlsx`
+- a sample of Good/Marginal/Not Suitable rows, plus the overall counts):
+
+![Suitability table](./docs/preview_table.png)
+
+*(These three images are static renders built from the real pipeline data
+for documentation purposes - not literal screenshots of the interactive
+HTML, since this environment couldn't install a headless browser to capture
+one. Open `forecast_report.html` itself for the live, hoverable, zoomable
+version.)*
+
 ---
 
 ## 1. Data source
