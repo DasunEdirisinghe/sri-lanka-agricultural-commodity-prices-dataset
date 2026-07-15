@@ -23,6 +23,32 @@ each step.
 
 ---
 
+## Forecast report preview
+
+The final output of the pipeline, `forecast_report.html`, is a single
+self-contained file - just double-click it (or drag it into a browser) to
+open, no server or internet connection needed after it's generated.
+
+What you'll see:
+
+- A grid of 65 small charts, one per item, each showing the actual historical
+  price (blue line, with the reported min-max range shaded behind it) next to
+  the Prophet forecast (orange line, with its uncertainty range shaded behind
+  it) for the next `--days` (default 30) days.
+- A text box at the top to filter the grid down to items matching a typed name.
+- Hovering anywhere on a chart pops up the exact date plus the actual or
+  predicted price range at that point.
+- A "View large" (⤢) button on every card opens that one chart full-size in a
+  pop-up dialog - useful once you want to zoom in on a single item's trend
+  instead of squinting at the small grid version.
+
+Because it embeds a full Plotly chart per item, the file itself is sizeable
+(roughly 10-15 MB) - that's expected and doesn't affect anything once it's
+open in a browser. Re-generate it any time with the command in
+[`COMMANDS.md`](./COMMANDS.md) after new data comes in.
+
+---
+
 ## 1. Data source
 
 HARTI publishes a daily "Wholesale Prices" PDF report containing two tables:
