@@ -212,6 +212,13 @@ Idempotency log: `prophet_data/conversion_log.csv`, keyed by source JSON
 filename + modification time. Also auto-removes any leftover CSV whose
 source JSON no longer exists (e.g. after adding an item to `IGNORED_ITEMS`).
 
+**What one item's CSV looks like** (real data, last 12 rows of
+`peliyagoda_up_country_vegetable_tomato.csv` - note `average_computed=True`
+and the blank `unit`, since Peliyagoda's source table has no native average
+or unit column, unlike Pettah):
+
+![Prophet item CSV sample](./docs/preview_csv.png)
+
 ### Stage 4 - `generate_forecasts.py`
 
 For each item CSV: fits a Prophet model on the historical `ds`/`y` series
